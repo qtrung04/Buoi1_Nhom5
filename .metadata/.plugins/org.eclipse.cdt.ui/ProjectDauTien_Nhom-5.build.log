@@ -1,0 +1,21 @@
+16:17:06 **** Incremental Build of configuration Debug for project ProjectDauTien_Nhom-5 ****
+make -j12 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F401RE -DSTM32 -DSTM32F401RETx -DSTM32F4 -c -I../Inc -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/CMSIS/Include" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Drivers/STM32F401RE_StdPeriph_Driver/inc" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/button" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/buzzer" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/led" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/rtos" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/sensor" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/serial" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Middle/ucglib" -I"D:/STM32CubeIDE_1.16.1/library/SDK_1.0.3_NUCLEO-F401RE/shared/Utilities" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c: In function 'main':
+../Src/main.c:9:5: warning: implicit declaration of function 'SystemCoreClockUpdate' [-Wimplicit-function-declaration]
+    9 |     SystemCoreClockUpdate();    // cập clock
+      |     ^~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "ProjectDauTien_Nhom-5.elf" @"objects.list"  -lLibraries -mcpu=cortex-m4 -T"D:\SV\Code\STM32\Buoi1_Nhom5\ProjectDauTien_Nhom-5\STM32F401RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="ProjectDauTien_Nhom-5.map" -Wl,--gc-sections -static -L"D:\STM32CubeIDE_1.16.1\library\SDK_1.0.3_NUCLEO-F401RE\lib_stm" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: ProjectDauTien_Nhom-5.elf
+ 
+arm-none-eabi-size  ProjectDauTien_Nhom-5.elf 
+arm-none-eabi-objdump -h -S ProjectDauTien_Nhom-5.elf  > "ProjectDauTien_Nhom-5.list"
+   text	   data	    bss	    dec	    hex	filename
+  15204	     40	   6264	  21508	   5404	ProjectDauTien_Nhom-5.elf
+Finished building: default.size.stdout
+ 
+Finished building: ProjectDauTien_Nhom-5.list
+ 
+
+16:17:07 Build Finished. 0 errors, 1 warnings. (took 569ms)
+

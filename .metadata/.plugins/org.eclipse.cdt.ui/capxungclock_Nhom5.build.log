@@ -1,0 +1,10 @@
+16:18:46 **** Incremental Build of configuration Debug for project capxungclock_Nhom5 ****
+make -j12 all 
+arm-none-eabi-size  capxungclock_Nhom5.elf 
+   text	   data	    bss	    dec	    hex	filename
+    956	      4	   1572	   2532	    9e4	capxungclock_Nhom5.elf
+Finished building: default.size.stdout
+ 
+
+16:18:46 Build Finished. 0 errors, 0 warnings. (took 215ms)
+
